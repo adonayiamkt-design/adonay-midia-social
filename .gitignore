@@ -1,0 +1,11 @@
+# Sistema
+.DS_Store
+
+# Material de origem recebido (não faz parte do site publicado)
+material-recebido/
+preparar_imagens.py
+
+# Imagens de trabalho não usadas no site
+img/Captura de Tela *
+img/Feed - Adonay 2026-2.png
+img/kuerulline.png

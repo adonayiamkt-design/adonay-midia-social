@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Adonay Mídia Social">
+  <rect width="64" height="64" rx="14" fill="#7E01E0"/>
+  <g fill="#FFFFFF">
+    <ellipse cx="21" cy="24" rx="5.2" ry="6.6"/>
+    <ellipse cx="32" cy="20.5" rx="5.2" ry="7"/>
+    <ellipse cx="43" cy="24" rx="5.2" ry="6.6"/>
+    <path d="M32 30c6.4 0 12.2 4.4 12.2 9.9 0 4.3-3.6 6.6-7.7 5.5-2.9-.8-6.1-.8-9 0-4.1 1.1-7.7-1.2-7.7-5.5C19.8 34.4 25.6 30 32 30z"/>
+  </g>
+  <circle cx="47.5" cy="16.5" r="5" fill="#FE00CE"/>
+</svg>
