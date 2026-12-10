@@ -1278,6 +1278,34 @@ body.nav-open { overflow: hidden; }
 }
 .valor-nota strong { color: var(--preto-suave); }
 
+/* Selo de contrato — destaque sutil logo abaixo da tabela */
+.valor-contrato {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 0;
+  padding: 11px 16px;
+  border: 1px solid rgba(126, 1, 224, 0.22);
+  border-radius: 12px;
+  background: var(--rosa-lavanda);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--texto-suave);
+}
+.valor-contrato__selo {
+  flex: 0 0 auto;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: var(--roxo);
+  color: #fff;
+  font-size: 0.55rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 .valor-obs {
   margin: 12px 0 0;
   font-size: 0.76rem;
